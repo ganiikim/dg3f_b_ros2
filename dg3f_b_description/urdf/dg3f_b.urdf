@@ -414,7 +414,7 @@
       <parent link="l_dg_base"/>
       <child link="l_dg_1_1"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-1.0472" upper="1.0472" />
+      <limit effort="10.0" velocity="5.0" lower="-1.3963" upper="1.3963" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -423,7 +423,7 @@
       <parent link="l_dg_1_1"/>
       <child link="l_dg_1_2"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-1.76278" upper="1.76278" />
+      <limit effort="10.0" velocity="5.0" lower="-1.7453" upper="-1.7453" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -432,7 +432,7 @@
       <parent link="l_dg_1_2"/>
       <child link="l_dg_1_3"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-0.15708" upper="2.53073" />
+      <limit effort="10.0" velocity="5.0" lower="-0.0873" upper="2.4435" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -441,7 +441,7 @@
       <parent link="l_dg_1_3"/>
       <child link="l_dg_1_4"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-0.226893" upper="2.02458"/>
+      <limit effort="10.0" velocity="5.0" lower="-1.3089969" upper="2.0071286"/>
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -458,7 +458,7 @@
       <parent link="l_dg_base"/>
       <child link="l_dg_2_1"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-1.91986" upper="0.139626" />
+      <limit effort="10.0" velocity="5.0" lower="-2.0071286" upper="0.0872665" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -467,7 +467,7 @@
       <parent link="l_dg_2_1"/>
       <child link="l_dg_2_2"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-1.76278" upper="1.76278" />
+      <limit effort="10.0" velocity="5.0" lower="-1.7453293" upper="1.7453293" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -476,7 +476,7 @@
       <parent link="l_dg_2_2"/>
       <child link="l_dg_2_3"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-0.15708" upper="2.53073" />
+      <limit effort="10.0" velocity="5.0" lower="-0.0872665" upper="2.4434610" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -485,7 +485,7 @@
       <parent link="l_dg_2_3"/>
       <child link="l_dg_2_4"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-0.226893" upper="2.02458" />
+      <limit effort="10.0" velocity="5.0" lower="-1.3089969" upper="2.0071286" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -511,7 +511,7 @@
       <parent link="l_dg_3_1"/>
       <child link="l_dg_3_2"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-1.76278" upper="1.76278" />
+      <limit effort="10.0" velocity="5.0" lower="-1.7453293" upper="1.7453293" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -520,7 +520,7 @@
       <parent link="l_dg_3_2"/>
       <child link="l_dg_3_3"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-0.15708" upper="2.53073" />
+      <limit effort="10.0" velocity="5.0" lower="-0.0872665" upper="2.4434610" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
@@ -529,7 +529,7 @@
       <parent link="l_dg_3_3"/>
       <child link="l_dg_3_4"/>
       <axis xyz="0.0 0.0 1.0"/>
-      <limit effort="10.0" velocity="5.0" lower="-0.226893" upper="2.02458" />
+      <limit effort="10.0" velocity="5.0" lower="-1.3089969" upper="2.0071286" />
       <dynamics damping="1.1" friction="1.1"/>
    </joint>
 
